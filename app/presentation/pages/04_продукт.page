@@ -1,0 +1,78 @@
+pageType: content
+background: {type: solid, color: "$paper"}
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 34, 400, 20]
+    content: {style: "$kicker", text: "03 · ПРОДУКТ"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 68, 850, 48]
+    content: {style: "$title", fontSize: 32, wrap: false, text: "Из переписки — в управляемый черновик заказа"}
+  - elementId: feature-1-icon
+    elementType: icon
+    bounds: [58, 151, 25, 25]
+    iconName: "far:envelope"
+    fill: {type: solid, color: "$green"}
+  - elementId: feature-1-title
+    elementType: text
+    bounds: [98, 143, 186, 30]
+    content: {fontFamily: MiSans, fontSize: 19, bold: true, color: "$teal", text: "Письма на входе"}
+  - elementId: feature-1-body
+    elementType: text
+    bounds: [98, 178, 184, 62]
+    content: {style: "$small", fontSize: 14, text: "Ручной ввод и получение писем по IMAP."}
+  - elementId: feature-line-1
+    elementType: line
+    bounds: [58, 256, 224, 2]
+    viewBox: [224, 2]
+    points: "0,1 224,1"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: feature-2-icon
+    elementType: icon
+    bounds: [58, 282, 25, 25]
+    iconName: "fas:link"
+    fill: {type: solid, color: "$green"}
+  - elementId: feature-2-title
+    elementType: text
+    bounds: [98, 274, 190, 30]
+    content: {fontFamily: MiSans, fontSize: 19, bold: true, color: "$teal", text: "Единая цепочка"}
+  - elementId: feature-2-body
+    elementType: text
+    bounds: [98, 309, 184, 66]
+    content: {style: "$small", fontSize: 14, text: "Заказы, дополнения и отмены с историей версий."}
+  - elementId: feature-line-2
+    elementType: line
+    bounds: [58, 391, 224, 2]
+    viewBox: [224, 2]
+    points: "0,1 224,1"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: feature-3-icon
+    elementType: icon
+    bounds: [58, 417, 25, 25]
+    iconName: "fas:file-export"
+    fill: {type: solid, color: "$green"}
+  - elementId: feature-3-title
+    elementType: text
+    bounds: [98, 409, 190, 30]
+    content: {fontFamily: MiSans, fontSize: 19, bold: true, color: "$teal", text: "CSV для склада"}
+  - elementId: feature-3-body
+    elementType: text
+    bounds: [98, 444, 184, 56]
+    content: {style: "$small", fontSize: 13, text: "CSV после проверки и подтверждения менеджером."}
+  - elementId: screenshot
+    elementType: image
+    bounds: [315, 130, 603, 365]
+    src: "media/рабочая-область.png"
+    fit: {mode: cover}
+    crop: {top: 0.04, bottom: 0.08}
+    border: {style: solid, width: 1, color: "$line"}
+    shadow: {blur: 14, color: "#09375318", offset: [0, 5]}
+  - elementId: screenshot-caption
+    elementType: text
+    bounds: [318, 502, 596, 18]
+    content: {fontFamily: MiSans, fontSize: 11, color: "$muted", align: [right, middle], text: "Реальный экран прототипа: заказ, проверки, исходное письмо и выгрузка"}
+  - elementId: page-num
+    elementType: text
+    bounds: [267, 501, 40, 18]
+    content: {fontFamily: MiSans, fontSize: 11, color: "$muted", align: [right, middle], text: "04 / 09"}

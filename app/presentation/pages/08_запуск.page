@@ -1,0 +1,98 @@
+pageType: content
+background: {type: solid, color: "$white"}
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 40, 400, 20]
+    content: {style: "$kicker", text: "07 · ЗАПУСК И ПИЛОТ"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 78, 850, 52]
+    content: {style: "$title", fontSize: 34, wrap: false, text: "Запуск: реальные данные и контроль менеджера"}
+  - elementId: path
+    elementType: line
+    bounds: [100, 174, 720, 190]
+    viewBox: [720, 190]
+    points: "0,0 240,65 480,125 720,190"
+    curve: smooth
+    border: {style: solid, width: 2, color: "$line"}
+  - elementId: step1-circle
+    elementType: shape
+    bounds: [76, 150, 48, 48]
+    shapeName: ellipse
+    fill: {type: solid, color: "$teal"}
+  - elementId: step1-num
+    elementType: text
+    bounds: [76, 150, 48, 48]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, color: "$white", align: [center, middle], text: "01"}
+  - elementId: step1-title
+    elementType: text
+    bounds: [58, 213, 178, 28]
+    content: {fontFamily: MiSans, fontSize: 20, bold: true, color: "$teal", text: "Данные"}
+  - elementId: step1-body
+    elementType: text
+    bounds: [58, 245, 184, 64]
+    content: {style: "$small", fontSize: 14, text: "Каталог, упаковки, клиенты, адреса и правила проверки."}
+  - elementId: step2-circle
+    elementType: shape
+    bounds: [316, 215, 48, 48]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint"}
+  - elementId: step2-num
+    elementType: text
+    bounds: [316, 215, 48, 48]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, color: "$teal", align: [center, middle], text: "02"}
+  - elementId: step2-title
+    elementType: text
+    bounds: [298, 278, 178, 28]
+    content: {fontFamily: MiSans, fontSize: 20, bold: true, color: "$teal", text: "Доступы"}
+  - elementId: step2-body
+    elementType: text
+    bounds: [298, 310, 184, 64]
+    content: {style: "$small", fontSize: 14, text: "Отдельный ящик, IMAP и пароль приложения для подключения."}
+  - elementId: step3-circle
+    elementType: shape
+    bounds: [556, 275, 48, 48]
+    shapeName: ellipse
+    fill: {type: solid, color: "$teal"}
+  - elementId: step3-num
+    elementType: text
+    bounds: [556, 275, 48, 48]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, color: "$white", align: [center, middle], text: "03"}
+  - elementId: step3-title
+    elementType: text
+    bounds: [538, 338, 190, 28]
+    content: {fontFamily: MiSans, fontSize: 20, bold: true, color: "$teal", text: "Обучение и пилот"}
+  - elementId: step3-body
+    elementType: text
+    bounds: [538, 370, 196, 58]
+    content: {style: "$small", fontSize: 14, text: "Менеджер работает с черновиками; команда замеряет результат."}
+  - elementId: step4-circle
+    elementType: shape
+    bounds: [796, 340, 48, 48]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint"}
+  - elementId: step4-num
+    elementType: text
+    bounds: [796, 340, 48, 48]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, color: "$teal", align: [center, middle], text: "04"}
+  - elementId: step4-title
+    elementType: text
+    bounds: [778, 403, 150, 28]
+    content: {fontFamily: MiSans, fontSize: 20, bold: true, color: "$teal", text: "Поддержка"}
+  - elementId: step4-body
+    elementType: text
+    bounds: [710, 435, 218, 52]
+    content: {style: "$small", fontSize: 13, align: [right, top], text: "Журнал решений, разбор спорных писем, обновление справочников."}
+  - elementId: metrics-label
+    elementType: text
+    bounds: [58, 420, 190, 20]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, letterSpacing: 1.4, color: "$green", text: "МЕТРИКИ ПИЛОТА"}
+  - elementId: metrics
+    elementType: text
+    bounds: [58, 450, 500, 50]
+    content: {fontFamily: MiSans, fontSize: 15, lineHeight: 1.4, color: "$teal", text: "Время на заказ · доля писем без доработки · уточнения · ошибки в позициях и условиях"}
+  - elementId: page-num
+    elementType: text
+    bounds: [850, 504, 50, 18]
+    content: {fontFamily: MiSans, fontSize: 11, color: "$muted", align: [right, middle], text: "08 / 09"}

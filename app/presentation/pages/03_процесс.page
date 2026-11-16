@@ -1,0 +1,114 @@
+pageType: content
+background: {type: solid, color: "$white"}
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 42, 440, 20]
+    content: {style: "$kicker", text: "02 · ЧТО МЫ УЧЛИ В ПРОЦЕССЕ"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 82, 850, 88]
+    content:
+      style: "$title"
+      fontSize: 36
+      text: "В потоке писем каждая ситуация требует своего решения"
+  - elementId: input-caption
+    elementType: text
+    bounds: [58, 182, 240, 20]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, letterSpacing: 1.5, color: "$muted", text: "ВХОДЯЩАЯ ПОЧТА"}
+  - elementId: input-1-dot
+    elementType: shape
+    bounds: [58, 220, 10, 10]
+    shapeName: ellipse
+    fill: {type: solid, color: "$green"}
+  - elementId: input-1
+    elementType: text
+    bounds: [84, 207, 342, 52]
+    content:
+      fontFamily: MiSans
+      fontSize: 16
+      lineHeight: 1.35
+      color: "$teal"
+      text: |
+        <p><strong>«Нужны 3 коробки P02»</strong></p>
+        <p><span style="font-size:13px; color:$muted;">Новый заказ · упаковки требуют пересчёта</span></p>
+  - elementId: input-2-dot
+    elementType: shape
+    bounds: [58, 287, 10, 10]
+    shapeName: ellipse
+    fill: {type: solid, color: "$green"}
+  - elementId: input-2
+    elementType: text
+    bounds: [84, 274, 342, 52]
+    content:
+      fontFamily: MiSans
+      fontSize: 16
+      lineHeight: 1.35
+      color: "$teal"
+      text: |
+        <p><strong>«Добавьте ещё 5 штук»</strong></p>
+        <p><span style="font-size:13px; color:$muted;">Дополнение · нужно найти правильный заказ</span></p>
+  - elementId: input-3-dot
+    elementType: shape
+    bounds: [58, 354, 10, 10]
+    shapeName: ellipse
+    fill: {type: solid, color: "$amber"}
+  - elementId: input-3
+    elementType: text
+    bounds: [84, 341, 342, 52]
+    content:
+      fontFamily: MiSans
+      fontSize: 16
+      lineHeight: 1.35
+      color: "$teal"
+      text: |
+        <p><strong>«Завтра на обычный адрес»</strong></p>
+        <p><span style="font-size:13px; color:$muted;">Неполные данные · нельзя додумывать</span></p>
+  - elementId: input-4-dot
+    elementType: shape
+    bounds: [58, 421, 10, 10]
+    shapeName: ellipse
+    fill: {type: solid, color: "$muted"}
+  - elementId: input-4
+    elementType: text
+    bounds: [84, 408, 342, 52]
+    content:
+      fontFamily: MiSans
+      fontSize: 16
+      lineHeight: 1.35
+      color: "$teal"
+      text: |
+        <p><strong>«Скидки до конца недели»</strong></p>
+        <p><span style="font-size:13px; color:$muted;">Рассылка · заказ создавать не нужно</span></p>
+  - elementId: connector
+    elementType: line
+    bounds: [450, 216, 102, 220]
+    viewBox: [102, 220]
+    points: "0,0 100,110 0,220"
+    curve: sharp
+    border: {style: solid, width: 1.5, color: "$line"}
+  - elementId: bottleneck-icon
+    elementType: icon
+    bounds: [594, 205, 42, 42]
+    iconName: "fas:user-check"
+    fill: {type: solid, color: "$teal"}
+  - elementId: bottleneck-label
+    elementType: text
+    bounds: [654, 200, 246, 30]
+    content: {fontFamily: MiSans, fontSize: 12, bold: true, letterSpacing: 1.4, color: "$green", text: "УЗКОЕ МЕСТО"}
+  - elementId: bottleneck-title
+    elementType: text
+    bounds: [654, 235, 250, 64]
+    content: {fontFamily: MiSans, fontSize: 25, bold: true, lineHeight: 1.2, color: "$teal", text: "Решения остаются у менеджера"}
+  - elementId: bottleneck-body
+    elementType: text
+    bounds: [654, 315, 246, 88]
+    content: {style: "$body", fontSize: 16, text: "Он разбирает контекст, проверяет каталог и решает, что делать с каждым письмом."}
+  - elementId: conclusion
+    elementType: text
+    bounds: [540, 439, 360, 44]
+    content: {fontFamily: MiSans, fontSize: 17, bold: true, lineHeight: 1.3, color: "$green", text: "OrderPilot перенимает разбор, но сохраняет контроль и историю решений."}
+  - elementId: page-num
+    elementType: text
+    bounds: [850, 496, 50, 20]
+    content: {fontFamily: MiSans, fontSize: 11, color: "$muted", align: [right, middle], text: "03 / 09"}

@@ -1,0 +1,81 @@
+pageType: final
+background: {type: solid, color: "$mint"}
+elements:
+  - elementId: accent-circle
+    elementType: shape
+    bounds: [-120, 280, 300, 300]
+    shapeName: ellipse
+    fill: {type: solid, color: "#C5E4D8"}
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 42, 400, 20]
+    content: {style: "$kicker", color: "$teal", text: "ЖИВАЯ ДЕМОНСТРАЦИЯ"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 104, 510, 132]
+    content:
+      fontFamily: MiSans
+      fontSize: 48
+      bold: true
+      lineHeight: 1.13
+      color: "$teal"
+      text: |
+        Давайте проверим
+        на вашем письме.
+  - elementId: lead
+    elementType: text
+    bounds: [58, 258, 450, 66]
+    content: {style: "$body", fontSize: 18, color: "$text", text: "Новый пример жюри проходит тот же путь: извлечение, связывание, проверки и решение менеджера."}
+  - elementId: demo-1-num
+    elementType: text
+    bounds: [594, 103, 44, 24]
+    content: {fontFamily: MiSans, fontSize: 12, bold: true, color: "$green", text: "01"}
+  - elementId: demo-1
+    elementType: text
+    bounds: [646, 97, 254, 58]
+    content: {fontFamily: MiSans, fontSize: 17, lineHeight: 1.35, color: "$teal", text: "Вставляем письмо или получаем его через почту"}
+  - elementId: demo-line-1
+    elementType: line
+    bounds: [594, 169, 306, 2]
+    viewBox: [306, 2]
+    points: "0,1 306,1"
+    border: {style: solid, width: 1, color: "#9FC9BA"}
+  - elementId: demo-2-num
+    elementType: text
+    bounds: [594, 195, 44, 24]
+    content: {fontFamily: MiSans, fontSize: 12, bold: true, color: "$green", text: "02"}
+  - elementId: demo-2
+    elementType: text
+    bounds: [646, 189, 254, 58]
+    content: {fontFamily: MiSans, fontSize: 17, lineHeight: 1.35, color: "$teal", text: "Проверяем состав, условия и замечания агента"}
+  - elementId: demo-line-2
+    elementType: line
+    bounds: [594, 261, 306, 2]
+    viewBox: [306, 2]
+    points: "0,1 306,1"
+    border: {style: solid, width: 1, color: "#9FC9BA"}
+  - elementId: demo-3-num
+    elementType: text
+    bounds: [594, 287, 44, 24]
+    content: {fontFamily: MiSans, fontSize: 12, bold: true, color: "$green", text: "03"}
+  - elementId: demo-3
+    elementType: text
+    bounds: [646, 281, 254, 82]
+    content: {fontFamily: MiSans, fontSize: 17, lineHeight: 1.35, color: "$teal", text: "Подтверждаем заказ и экспортируем CSV — либо задаём вопрос клиенту"}
+  - elementId: final-band
+    elementType: shape
+    bounds: [0, 410, 960, 130]
+    shapeName: rect
+    fill: {type: solid, color: "$teal"}
+  - elementId: final-statement
+    elementType: text
+    bounds: [56, 442, 700, 48]
+    content: {fontFamily: MiSans, fontSize: 30, bold: true, color: "$white", wrap: false, text: "Агент готовит. Менеджер решает."}
+  - elementId: final-brand
+    elementType: text
+    bounds: [58, 500, 300, 18]
+    content: {fontFamily: MiSans, fontSize: 11, letterSpacing: 1.3, color: "$mint2", text: "ORDERPILOT · ОФИС-МАРКЕТ"}
+  - elementId: page-num
+    elementType: text
+    bounds: [850, 496, 50, 18]
+    content: {fontFamily: MiSans, fontSize: 11, color: "#A9BEC5", align: [right, middle], text: "09 / 09"}

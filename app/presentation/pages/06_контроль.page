@@ -1,0 +1,68 @@
+pageType: content
+background: {type: solid, color: "$teal"}
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 40, 410, 20]
+    content: {style: "$kicker", color: "$mint2", text: "05 · ГЛАВНОЕ ОТЛИЧИЕ"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 83, 392, 128]
+    content:
+      fontFamily: MiSans
+      fontSize: 35
+      bold: true
+      lineHeight: 1.16
+      color: "$white"
+      text: "Если данных не хватает, заказ остаётся черновиком"
+  - elementId: lead
+    elementType: text
+    bounds: [56, 228, 356, 74]
+    content:
+      fontFamily: MiSans
+      fontSize: 17
+      lineHeight: 1.45
+      color: "#C9DADF"
+      text: "Агент фиксирует блокирующее замечание и готовит уточняющий вопрос. Подтверждение при этом недоступно."
+  - elementId: guard-1-dot
+    elementType: shape
+    bounds: [58, 337, 8, 8]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint2"}
+  - elementId: guard-1
+    elementType: text
+    bounds: [82, 323, 340, 40]
+    content: {fontFamily: MiSans, fontSize: 15, lineHeight: 1.35, color: "$white", text: "Неизвестный товар не заменяется похожим"}
+  - elementId: guard-2-dot
+    elementType: shape
+    bounds: [58, 389, 8, 8]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint2"}
+  - elementId: guard-2
+    elementType: text
+    bounds: [82, 375, 340, 40]
+    content: {fontFamily: MiSans, fontSize: 15, lineHeight: 1.35, color: "$white", text: "Неоднозначное письмо идёт на ручную проверку"}
+  - elementId: guard-3-dot
+    elementType: shape
+    bounds: [58, 441, 8, 8]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint2"}
+  - elementId: guard-3
+    elementType: text
+    bounds: [82, 427, 348, 48]
+    content: {fontFamily: MiSans, fontSize: 15, lineHeight: 1.35, color: "$white", text: "Почта меняет только заказы со статусом «Требует внимания»"}
+  - elementId: screenshot
+    elementType: image
+    bounds: [482, 62, 432, 396]
+    src: "media/блокировка-подтверждения.png"
+    fit: {mode: cover}
+    border: {style: solid, width: 1, color: "#6D8D99"}
+    shadow: {blur: 16, color: "#00000028", offset: [0, 6]}
+  - elementId: screenshot-caption
+    elementType: text
+    bounds: [486, 472, 426, 36]
+    content: {fontFamily: MiSans, fontSize: 11, lineHeight: 1.35, color: "#B7CCD2", text: "Реальный сценарий: товар отсутствует в каталоге, кнопка подтверждения заблокирована."}
+  - elementId: page-num
+    elementType: text
+    bounds: [56, 500, 50, 18]
+    content: {fontFamily: MiSans, fontSize: 11, color: "#A9BEC5", text: "06 / 09"}

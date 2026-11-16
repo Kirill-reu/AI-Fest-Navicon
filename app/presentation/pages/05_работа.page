@@ -1,0 +1,150 @@
+pageType: content
+background: {type: solid, color: "$white"}
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 40, 420, 20]
+    content: {style: "$kicker", text: "04 · КАК РАБОТАЕТ АГЕНТ"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 80, 850, 52]
+    content: {style: "$title", fontSize: 34, wrap: false, text: "Шесть этапов от письма до склада"}
+  - elementId: flow-line
+    elementType: line
+    bounds: [90, 191, 780, 2]
+    viewBox: [780, 2]
+    points: "0,1 780,1"
+    arrow: [null, stealth]
+    border: {style: solid, width: 2, color: "$line"}
+  - elementId: step1-circle
+    elementType: shape
+    bounds: [64, 165, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "$teal"}
+  - elementId: step1-icon
+    elementType: icon
+    bounds: [79, 180, 24, 24]
+    iconName: "far:envelope"
+    fill: {type: solid, color: "$white"}
+  - elementId: step1-num
+    elementType: text
+    bounds: [64, 139, 54, 18]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, color: "$green", align: [center, middle], text: "01"}
+  - elementId: step1-label
+    elementType: text
+    bounds: [45, 236, 94, 60]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, lineHeight: 1.25, color: "$teal", align: [center, top], text: "Получить письмо"}
+  - elementId: step2-circle
+    elementType: shape
+    bounds: [218, 165, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint"}
+  - elementId: step2-icon
+    elementType: icon
+    bounds: [233, 180, 24, 24]
+    iconName: "fas:filter"
+    fill: {type: solid, color: "$teal"}
+  - elementId: step2-num
+    elementType: text
+    bounds: [218, 139, 54, 18]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, color: "$green", align: [center, middle], text: "02"}
+  - elementId: step2-label
+    elementType: text
+    bounds: [194, 236, 104, 60]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, lineHeight: 1.25, color: "$teal", align: [center, top], text: "Отделить рассылки"}
+  - elementId: step3-circle
+    elementType: shape
+    bounds: [372, 165, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "$teal"}
+  - elementId: step3-icon
+    elementType: icon
+    bounds: [387, 180, 24, 24]
+    iconName: "fas:wand-magic-sparkles"
+    fill: {type: solid, color: "$white"}
+  - elementId: step3-num
+    elementType: text
+    bounds: [372, 139, 54, 18]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, color: "$green", align: [center, middle], text: "03"}
+  - elementId: step3-label
+    elementType: text
+    bounds: [343, 236, 114, 60]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, lineHeight: 1.25, color: "$teal", align: [center, top], text: "Извлечь и связать"}
+  - elementId: step4-circle
+    elementType: shape
+    bounds: [526, 165, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint"}
+  - elementId: step4-icon
+    elementType: icon
+    bounds: [541, 180, 24, 24]
+    iconName: "fas:list-check"
+    fill: {type: solid, color: "$teal"}
+  - elementId: step4-num
+    elementType: text
+    bounds: [526, 139, 54, 18]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, color: "$green", align: [center, middle], text: "04"}
+  - elementId: step4-label
+    elementType: text
+    bounds: [502, 236, 104, 60]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, lineHeight: 1.25, color: "$teal", align: [center, top], text: "Провести 7 проверок"}
+  - elementId: step5-circle
+    elementType: shape
+    bounds: [680, 165, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "$teal"}
+  - elementId: step5-icon
+    elementType: icon
+    bounds: [695, 180, 24, 24]
+    iconName: "fas:user-check"
+    fill: {type: solid, color: "$white"}
+  - elementId: step5-num
+    elementType: text
+    bounds: [680, 139, 54, 18]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, color: "$green", align: [center, middle], text: "05"}
+  - elementId: step5-label
+    elementType: text
+    bounds: [651, 236, 114, 60]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, lineHeight: 1.25, color: "$teal", align: [center, top], text: "Подтвердить менеджером"}
+  - elementId: step6-circle
+    elementType: shape
+    bounds: [834, 165, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint"}
+  - elementId: step6-icon
+    elementType: icon
+    bounds: [849, 180, 24, 24]
+    iconName: "fas:file-export"
+    fill: {type: solid, color: "$teal"}
+  - elementId: step6-num
+    elementType: text
+    bounds: [834, 139, 54, 18]
+    content: {fontFamily: MiSans, fontSize: 11, bold: true, color: "$green", align: [center, middle], text: "06"}
+  - elementId: step6-label
+    elementType: text
+    bounds: [810, 236, 104, 60]
+    content: {fontFamily: MiSans, fontSize: 15, bold: true, lineHeight: 1.25, color: "$teal", align: [center, top], text: "Выгрузить CSV"}
+  - elementId: responsibility-line
+    elementType: line
+    bounds: [56, 347, 848, 2]
+    viewBox: [848, 2]
+    points: "0,1 848,1"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: main-message
+    elementType: text
+    bounds: [56, 379, 848, 48]
+    content:
+      fontFamily: MiSans
+      fontSize: 25
+      bold: true
+      color: "$teal"
+      align: [center, middle]
+      text: "ИИ извлекает данные · правила проверяют · менеджер подтверждает"
+  - elementId: sub-message
+    elementType: text
+    bounds: [164, 442, 632, 44]
+    content: {style: "$body", fontSize: 15, align: [center, top], text: "При пробелах система формирует вопрос клиенту. При неоднозначности письмо уходит на ручную проверку."}
+  - elementId: page-num
+    elementType: text
+    bounds: [850, 504, 50, 18]
+    content: {fontFamily: MiSans, fontSize: 11, color: "$muted", align: [right, middle], text: "05 / 09"}

@@ -1,0 +1,97 @@
+pageType: content
+background: {type: solid, color: "$paper"}
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 42, 400, 20]
+    content: {style: "$kicker", text: "01 · ПРОБЛЕМА ЗАКАЗЧИКА"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 90, 510, 116]
+    content:
+      fontFamily: MiSans
+      fontSize: 43
+      bold: true
+      lineHeight: 1.13
+      color: "$teal"
+      text: |
+        Заказ уже в письме.
+        Но ещё не в системе.
+  - elementId: lead
+    elementType: text
+    bounds: [56, 229, 440, 86]
+    content:
+      style: "$body"
+      fontSize: 18
+      text: "Менеджер читает свободный текст, ищет товары в каталоге, пересчитывает упаковки и вручную собирает заказ."
+  - elementId: pain-1-num
+    elementType: text
+    bounds: [596, 102, 46, 28]
+    content: {fontFamily: MiSans, fontSize: 13, bold: true, color: "$green", text: "01"}
+  - elementId: pain-1-title
+    elementType: text
+    bounds: [650, 98, 250, 28]
+    content: {fontFamily: MiSans, fontSize: 20, bold: true, color: "$teal", text: "Свободная форма"}
+  - elementId: pain-1-body
+    elementType: text
+    bounds: [650, 129, 250, 48]
+    content: {style: "$small", fontSize: 14, text: "Названия, сокращения, коробки вместо базовых единиц."}
+  - elementId: divider-1
+    elementType: line
+    bounds: [596, 191, 306, 2]
+    viewBox: [306, 2]
+    points: "0,1 306,1"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: pain-2-num
+    elementType: text
+    bounds: [596, 215, 46, 28]
+    content: {fontFamily: MiSans, fontSize: 13, bold: true, color: "$green", text: "02"}
+  - elementId: pain-2-title
+    elementType: text
+    bounds: [650, 211, 250, 28]
+    content: {fontFamily: MiSans, fontSize: 20, bold: true, color: "$teal", text: "Ручной перенос"}
+  - elementId: pain-2-body
+    elementType: text
+    bounds: [650, 242, 250, 48]
+    content: {style: "$small", fontSize: 14, text: "Каждая позиция и условие доставки требуют внимания."}
+  - elementId: divider-2
+    elementType: line
+    bounds: [596, 305, 306, 2]
+    viewBox: [306, 2]
+    points: "0,1 306,1"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: pain-3-num
+    elementType: text
+    bounds: [596, 329, 46, 28]
+    content: {fontFamily: MiSans, fontSize: 13, bold: true, color: "$green", text: "03"}
+  - elementId: pain-3-title
+    elementType: text
+    bounds: [650, 325, 250, 28]
+    content: {fontFamily: MiSans, fontSize: 20, bold: true, color: "$teal", text: "Уточнения в цепочках"}
+  - elementId: pain-3-body
+    elementType: text
+    bounds: [650, 356, 250, 48]
+    content: {style: "$small", fontSize: 14, text: "Дополнение легко принять за новый заказ или потерять."}
+  - elementId: bottom-band
+    elementType: shape
+    bounds: [0, 448, 960, 92]
+    shapeName: rect
+    fill: {type: solid, color: "$mint"}
+  - elementId: bottom-icon
+    elementType: icon
+    bounds: [58, 474, 30, 30]
+    iconName: "fas:triangle-exclamation"
+    fill: {type: solid, color: "$amber"}
+  - elementId: bottom-text
+    elementType: text
+    bounds: [108, 464, 730, 54]
+    content:
+      fontFamily: MiSans
+      fontSize: 18
+      lineHeight: 1.35
+      color: "$teal"
+      text: "Цена пропущенной детали — неверный товар, срок или адрес уже в работе склада."
+  - elementId: page-num
+    elementType: text
+    bounds: [850, 484, 50, 20]
+    content: {fontFamily: MiSans, fontSize: 11, color: "$muted", align: [right, middle], text: "02 / 09"}

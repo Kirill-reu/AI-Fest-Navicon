@@ -1,0 +1,117 @@
+pageType: content
+background: {type: solid, color: "$paper"}
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [56, 40, 400, 20]
+    content: {style: "$kicker", text: "06 · ЭКОНОМИЧЕСКИЙ ЭФФЕКТ"}
+  - elementId: title
+    elementType: text
+    bounds: [54, 78, 850, 52]
+    content: {style: "$title", fontSize: 34, wrap: false, text: "Эффект считаем на понятных допущениях"}
+  - elementId: assumption-1
+    elementType: text
+    bounds: [58, 145, 230, 48]
+    content:
+      fontFamily: MiSans
+      fontSize: 14
+      lineHeight: 1.35
+      color: "$muted"
+      text: |
+        <p><span style="font-size:22px; color:$teal;"><strong>500 писем</strong></span></p>
+        <p>в месяц</p>
+  - elementId: assumption-2
+    elementType: text
+    bounds: [330, 145, 250, 48]
+    content:
+      fontFamily: MiSans
+      fontSize: 14
+      lineHeight: 1.35
+      color: "$muted"
+      text: |
+        <p><span style="font-size:22px; color:$teal;"><strong>5 мин → 1 мин</strong></span></p>
+        <p>обработка → проверка</p>
+  - elementId: assumption-3
+    elementType: text
+    bounds: [654, 145, 240, 48]
+    content:
+      fontFamily: MiSans
+      fontSize: 14
+      lineHeight: 1.35
+      color: "$muted"
+      text: |
+        <p><span style="font-size:22px; color:$teal;"><strong>500 ₽/час</strong></span></p>
+        <p>условная ставка</p>
+  - elementId: assumption-line-1
+    elementType: line
+    bounds: [300, 144, 2, 54]
+    viewBox: [2, 54]
+    points: "1,0 1,54"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: assumption-line-2
+    elementType: line
+    bounds: [620, 144, 2, 54]
+    viewBox: [2, 54]
+    points: "1,0 1,54"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: time-number
+    elementType: text
+    bounds: [56, 227, 340, 86]
+    content:
+      fontFamily: MiSans
+      fontSize: 68
+      bold: true
+      color: "$teal"
+      wrap: false
+      text: "≈ 33,3 ч"
+  - elementId: time-label
+    elementType: text
+    bounds: [60, 315, 300, 26]
+    content: {fontFamily: MiSans, fontSize: 17, color: "$green", text: "экономии времени в месяц"}
+  - elementId: money-number
+    elementType: text
+    bounds: [516, 227, 390, 86]
+    content:
+      fontFamily: MiSans
+      fontSize: 62
+      bold: true
+      color: "$teal"
+      align: [right, top]
+      wrap: false
+      text: "≈ 16 700 ₽"
+  - elementId: money-label
+    elementType: text
+    bounds: [560, 315, 342, 26]
+    content: {fontFamily: MiSans, fontSize: 17, color: "$green", align: [right, top], text: "условной стоимости в месяц"}
+  - elementId: vertical-divider
+    elementType: line
+    bounds: [458, 224, 2, 122]
+    viewBox: [2, 122]
+    points: "1,0 1,122"
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: formula
+    elementType: text
+    bounds: [58, 371, 844, 32]
+    content:
+      fontFamily: MiSans
+      fontSize: 19
+      color: "$teal"
+      align: [center, middle]
+      text: "500 × (5 − 1) ÷ 60 = 33,3 часа     ·     33,3 × 500 ₽ ≈ 16 700 ₽"
+  - elementId: caveat-band
+    elementType: shape
+    bounds: [0, 438, 960, 102]
+    shapeName: rect
+    fill: {type: solid, color: "$amberBg"}
+  - elementId: caveat-title
+    elementType: text
+    bounds: [58, 456, 310, 24]
+    content: {fontFamily: MiSans, fontSize: 13, bold: true, letterSpacing: 1.1, color: "$amber", text: "ПРИМЕР ОЦЕНКИ, НЕ РЕЗУЛЬТАТ ПИЛОТА"}
+  - elementId: caveat-body
+    elementType: text
+    bounds: [58, 486, 760, 32]
+    content: {fontFamily: MiSans, fontSize: 14, color: "$teal", text: "На пилоте допущения заменяются замерами: время на заказ, доля уточнений и число ошибок."}
+  - elementId: page-num
+    elementType: text
+    bounds: [850, 488, 50, 18]
+    content: {fontFamily: MiSans, fontSize: 11, color: "$muted", align: [right, middle], text: "07 / 09"}

@@ -1,0 +1,106 @@
+pageType: cover
+background: {type: solid, color: "$teal"}
+elements:
+  - elementId: halo
+    elementType: shape
+    bounds: [610, -120, 470, 470]
+    shapeName: ellipse
+    fill: {type: solid, color: "#124B63"}
+  - elementId: mint-dot
+    elementType: shape
+    bounds: [850, 64, 18, 18]
+    shapeName: ellipse
+    fill: {type: solid, color: "$mint2"}
+  - elementId: kicker
+    elementType: text
+    bounds: [58, 54, 400, 20]
+    content:
+      style: "$kicker"
+      color: "$mint2"
+      text: "ОФИС-МАРКЕТ · AI-АГЕНТ"
+  - elementId: title
+    elementType: text
+    bounds: [54, 128, 560, 92]
+    content:
+      fontFamily: MiSans
+      fontSize: 66
+      bold: true
+      color: "$white"
+      wrap: false
+      text: OrderPilot
+  - elementId: subtitle
+    elementType: text
+    bounds: [58, 234, 510, 94]
+    content:
+      fontFamily: MiSans
+      fontSize: 27
+      lineHeight: 1.28
+      color: "#E8F2EF"
+      text: |
+        ИИ-агент приёма заказов
+        для оптового поставщика
+  - elementId: cover-line
+    elementType: line
+    bounds: [58, 368, 476, 2]
+    viewBox: [476, 2]
+    points: "0,1 476,1"
+    border: {style: solid, width: 1, color: "#5D7E8C"}
+  - elementId: promise
+    elementType: text
+    bounds: [58, 392, 470, 34]
+    content:
+      fontFamily: MiSans
+      fontSize: 18
+      color: "$mint2"
+      text: "Агент готовит. Менеджер решает."
+  - elementId: flow-line-1
+    elementType: line
+    bounds: [713, 179, 78, 82]
+    viewBox: [78, 82]
+    points: "0,0 78,82"
+    curve: sharp
+    arrow: [null, stealth]
+    border: {style: solid, width: 2, color: "$mint2"}
+  - elementId: flow-line-2
+    elementType: line
+    bounds: [714, 284, 80, 80]
+    viewBox: [80, 80]
+    points: "0,0 80,80"
+    curve: sharp
+    arrow: [null, stealth]
+    border: {style: solid, width: 2, color: "$mint2"}
+  - elementId: mail-icon
+    elementType: icon
+    bounds: [664, 126, 58, 58]
+    iconName: "far:envelope"
+    fill: {type: solid, color: "$white"}
+  - elementId: mail-label
+    elementType: text
+    bounds: [628, 194, 128, 24]
+    content: {fontFamily: MiSans, fontSize: 12, bold: true, letterSpacing: 1.5, color: "$mint2", align: [center, middle], text: "ПИСЬМО"}
+  - elementId: draft-icon
+    elementType: icon
+    bounds: [790, 238, 56, 56]
+    iconName: "far:file-lines"
+    fill: {type: solid, color: "$white"}
+  - elementId: draft-label
+    elementType: text
+    bounds: [748, 304, 144, 24]
+    content: {fontFamily: MiSans, fontSize: 12, bold: true, letterSpacing: 1.5, color: "$mint2", align: [center, middle], text: "ЧЕРНОВИК"}
+  - elementId: warehouse-icon
+    elementType: icon
+    bounds: [662, 354, 58, 58]
+    iconName: "fas:warehouse"
+    fill: {type: solid, color: "$white"}
+  - elementId: warehouse-label
+    elementType: text
+    bounds: [625, 423, 132, 24]
+    content: {fontFamily: MiSans, fontSize: 12, bold: true, letterSpacing: 1.5, color: "$mint2", align: [center, middle], text: "CSV НА СКЛАД"}
+  - elementId: footer
+    elementType: text
+    bounds: [58, 486, 460, 20]
+    content: {fontFamily: MiSans, fontSize: 12, color: "#A9BEC5", text: "Рабочий прототип · презентация на 10 минут"}
+  - elementId: page-num
+    elementType: text
+    bounds: [850, 486, 50, 20]
+    content: {fontFamily: MiSans, fontSize: 11, color: "#A9BEC5", align: [right, middle], text: "01 / 09"}

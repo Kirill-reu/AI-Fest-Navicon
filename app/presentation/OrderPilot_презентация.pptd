@@ -1,0 +1,53 @@
+version: v2
+title: OrderPilot — ИИ-агент приёма заказов
+size: [960, 540]
+customFonts:
+  - family: MiSans
+    src: "https://statics.kimi.ai/neo-design-static/p-font/MiSans.ttf"
+theme:
+  colors:
+    teal: "#093753"
+    teal2: "#124B63"
+    paper: "#F4F7F6"
+    white: "#FFFFFF"
+    mint: "#D8EEE6"
+    mint2: "#A9D8C8"
+    green: "#2B7A66"
+    text: "#153B4B"
+    muted: "#637B84"
+    line: "#CFDDD9"
+    amber: "#B97A24"
+    amberBg: "#F6EBD8"
+  textStyles:
+    kicker:
+      fontFamily: MiSans
+      fontSize: 11
+      bold: true
+      letterSpacing: 1.8
+      color: "$green"
+    title:
+      fontFamily: MiSans
+      fontSize: 36
+      bold: true
+      lineHeight: 1.12
+      color: "$teal"
+    body:
+      fontFamily: MiSans
+      fontSize: 17
+      lineHeight: 1.45
+      color: "$muted"
+    small:
+      fontFamily: MiSans
+      fontSize: 12
+      lineHeight: 1.35
+      color: "$muted"
+pages:
+  - pages/01_обложка.page
+  - pages/02_проблема.page
+  - pages/03_процесс.page
+  - pages/04_продукт.page
+  - pages/05_работа.page
+  - pages/06_контроль.page
+  - pages/07_эффект.page
+  - pages/08_запуск.page
+  - pages/09_демо.page
